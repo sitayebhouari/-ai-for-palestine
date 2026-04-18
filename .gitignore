@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+*.egg-info/
+.venv/
+venv/
+pdfs/
+*.pdf
+.DS_Store
+gradio_cached_examples/
+flagged/
+*.key
